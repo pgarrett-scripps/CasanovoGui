@@ -1,3 +1,12 @@
+# CasanovoGui
+
+[![PyPI](https://img.shields.io/pypi/v/casanovogui)](https://pypi.org/project/casanovogui/)
+[![Docker Hub](https://img.shields.io/docker/v/pgarrettscripps/casanovogui?label=docker)](https://hub.docker.com/r/pgarrettscripps/casanovogui)
+
+Streamlit app to run [Casanovo](https://github.com/Noble-Lab/casanovo) de novo peptide sequencing and browse its results.
+
+Casanovo needs a compatible GPU to process files in reasonable time. The Docker setup expects one (see [Dockerhub install](#dockerhub-install) to run without it).
+
 ## Try it out:
 - https://casanovogui.streamlit.app/search
 
